@@ -45,3 +45,23 @@ staleness_threshold_days: 30
     0 24px 48px -12px rgba(0, 0, 0, 0.55);
 }
 ```
+
+---
+
+## 4. Adaptive Bento Grid & Container Queries
+
+```css
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: clamp(1rem, 2vw, 1.5rem);
+}
+.bento-card { container-type: inline-size; }
+```
+
+---
+
+## 5. Preloaders, Skeletons & Reduced Motion
+
+* Keep preloaders under **800ms** or tie dismissal to `window.load` / first meaningful paint—never block interactive content indefinitely.
+* Always include `@media (prefers-reduced-motion: reduce)` to disable spin/pulse/3D transforms and turn sticky stacking into clean static cards.
