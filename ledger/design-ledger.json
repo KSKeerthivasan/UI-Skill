@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "policy": {
+    "prevent_repeat_by_default": true,
+    "allow_explicit_reuse": true,
+    "allow_cross_set_remix": true
+  },
+  "used_sets": [
+    {
+      "set_id": "SET-001",
+      "project": "modern-ui-demo (Spatial Agent Studio)",
+      "created_at": "2026-12-14",
+      "domain_axes": {
+        "density": "low-medium",
+        "tone": "futuristic-editorial",
+        "interaction": "3d-scroll-immersive",
+        "goal": "showcase"
+      },
+      "pinterest_sources": [
+        "Ocean Steward (Color Palette)",
+        "Make it realistic (3D Glassmorphism)",
+        "Loading Animations (Ring & Dots)",
+        "Blobs.axialstudio.io (3D Spatial Agent Office)"
+      ],
+      "dna": {
+        "aesthetic": "Spatial 3D Glassmorphism + Modular Bento",
+        "palette": "Ocean Steward Dark (#071016 / #1F4551 / #7EB1B9 / #EEF4F1)",
+        "typography": "Space Grotesk + Inter + JetBrains Mono",
+        "surface_effect": "Frosted 3D Glass (blur 20px, 1px top inner highlight, soft drop shadow)",
+        "3d_webgl": "Interactive CSS 3D Perspective Stage + Mouse Parallax (reduced-motion fallback)",
+        "scroll_choreo": "Scroll-Linked Progress + Layered Card Stacking",
+        "loader_micro": "Dual-Ring Pulse Preloader + Live Status Dots",
+        "navigation_ia": "Sticky Floating Glass Pill Navbar + Skip Link",
+        "responsive_grid": "Mobile-first Adaptive Bento + 44px+ touch targets",
+        "interactive_states": "Live Form Validation + Focus-visible rings",
+        "a11y_cwv": "WCAG AA contrast, semantic landmarks, prefers-reduced-motion",
+        "seo_deploy": "HTML5 landmarks, OpenGraph meta, zero-bundle fast LCP"
+      }
+    }
+  ]
+}
