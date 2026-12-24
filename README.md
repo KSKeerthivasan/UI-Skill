@@ -7,7 +7,7 @@
 [![Standards](https://img.shields.io/badge/UX-WCAG%202.2%20%2F%20OKLCH-1C1C1F?style=flat-square&labelColor=09090B)](references/ux-standards.md)
 [![License](https://img.shields.io/badge/License-MIT-1C1C1F?style=flat-square&labelColor=09090B)](LICENSE)
 
-[Why](#why-modern-ui-architect) · [Architecture](#architecture) · [Modes](#6-execution-modes) · [12D Guardrails](#12-dimension-guardrails) · [Blueprints](#reproducible-blueprints) · [Quickstart](#quickstart) · [Limitations](#honest-limitations) · [Contributing](#contributing)
+[Why](#why-modern-ui-architect) · [Architecture](#architecture) · [Scenarios](#scenarios--walkthroughs) · [Modes](#6-execution-modes) · [12D Guardrails](#12-dimension-guardrails) · [Blueprints](#reproducible-blueprints) · [Quickstart](#quickstart) · [Limitations](#honest-limitations) · [Contributing](#contributing)
 
 ---
 
@@ -24,6 +24,29 @@
 ## Architecture
 
 ![Modern UI Architect 4-Gate Funnel and Verification Pipeline](docs/assets/architecture.svg)
+
+---
+
+## Scenarios & Walkthroughs
+
+### Scenario 1 — Building a Brand-New Portfolio or 3D Showcase
+1. **Prompt 1 (`Kickoff Mode`):** *"Use `modern-ui-architect` to kickoff a creative developer portfolio."*
+2. The agent checks `design-ledger.json` (excluding past sets), searches Pinterest once with `Less AI` + `Video` chips, and presents a **12D Proposal** (e.g., 3D stage, kinetic typography, Ocean Steward palette, preloader) for 1-step approval.
+3. Once approved, it locks `tokens.css` + `design-system.md`. **Prompts 2, 3, 4…** (`Build Mode`) read only those lock files—zero extra searches.
+
+### Scenario 2 — Redesigning an Existing Website (Tables, Cards, Tabs, Filters, Drawers)
+1. **Prompt 1 (`Redesign Mode`):** *"Redesign this existing SaaS dashboard using `modern-ui-architect`."*
+2. The agent audits existing routes, tables, KPI cards, tabs, filter bars, and forms **first** so no logic breaks—then searches Pinterest for matching component patterns (e.g., hairline data tables, slide-over drawers, dark-terminal charts).
+3. Enforces [ux-standards.md](references/ux-standards.md) (`Esc` layered dismiss, `Arrow` key navigation, `tabular-nums`, URL-synced filters) while migrating components in place.
+
+### Scenario 3 — Saving & Publishing a Completed Website (`Mode 6`)
+1. When your website is finished, the agent prompts you (or you run `/modern-ui-architect finalize UI blueprint`).
+2. It **inspects the shipped code**, diffs draft pins in `ledger/drafts/` against what actually shipped (dropping unused experiments), and asks for your confirmation.
+3. Once confirmed, it saves `ledger/blueprints/SET-XXX-<slug>.md`, updates `design-ledger.json` (including `"favorite"` status & feedback), and pushes to GitHub.
+
+### Scenario 4 — Remixing Elements Across Past Websites
+* *"Combine the `palette` from `SET-001` with the `left-nav-rail-cmdk` and `right-slide-over-inspector-drawer` from `SET-002`."*
+* The agent locks those exact proven components and only searches Pinterest for any remaining slots.
 
 ### Token Budget
 
