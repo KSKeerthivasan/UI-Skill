@@ -1,6 +1,6 @@
 # Modern UI Architect (`modern-ui-architect`)
 
-> A `$0`-cost, discovery-first UI & Design System skill for AI coding agents that pulls live Pinterest inspiration once per project, locks a non-repeating 12-dimension design system, and cuts daily UI token burn by ~95%.
+> A `$0`-cost, discovery-first UI & Enterprise UX skill for AI coding agents that pulls live Pinterest inspiration once per project, enforces WCAG 2.2 / WAI-ARIA UX standards, locks a non-repeating 12-dimension design system, and publishes verified blueprints to GitHub.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-teal.svg)](#license)
 [![Cost: $0](https://img.shields.io/badge/Cost-%240%20No%20Paid%20APIs-brightgreen.svg)](#why-modern-ui-architect)
@@ -10,144 +10,76 @@
 
 ## Why Modern UI Architect?
 
-* **Fixes Stale AI Taste:** Static UI prompts produce dated, look-alike templates. `modern-ui-architect` explores live Pinterest boards and searches (`Less AI` + `Video` chips, visual similarity, and `"Visit site"` live CSS inspection) at project kickoff.
-* **Stops Token Burn:** Pure live-browsing on every prompt burns ~15,000–35,000+ tokens. This skill searches live **1x per project**, then runs daily coding (`Build Mode`) from a ~400–900 token lock file.
-* **Eliminates "Same-UI Syndrome":** `ledger/design-ledger.json` records every used system and blocks repeating palettes, font pairings, or scroll combos across projects—while letting you remix individual slots on command.
-* **Ships Deployable Public Websites:** Enforces 12 production guardrails (WCAG AA contrast, free Google Fonts/Fontshare, 3D/mobile fallbacks, `prefers-reduced-motion`, form states, Core Web Vitals, and SEO) across *any* domain.
+* **Fixes Stale AI Taste:** Explores live Pinterest boards and searches (`Less AI` + `Video` chips, visual similarity, and `"Visit site"` live CSS inspection) at project kickoff.
+* **Stops Token Burn (~95% Savings):** Searches live **1x per project**, then runs daily coding (`Build Mode`) from a ~400–900 token lock file.
+* **Enterprise UX Built In (`references/ux-standards.md`):** Enforces native `<dialog>` / Popover API / Anchor Positioning, `Esc` layered dismiss + focus restoration, Roving Tabindex (`Arrow` keys inside widgets), Logo $\rightarrow$ Home (`/`), URL-synced filters, `tabular-nums`, and intentional empty/loading/error states.
+* **Eliminates "Same-UI Syndrome":** `ledger/design-ledger.json` blocks repeating palettes, fonts, or scroll combos across projects—while letting you remix any element across past sets.
+* **Verified Blueprints (`ledger/blueprints/`):** Separates local WIP `ledger/drafts/` (git-ignored) from finalized, code-verified blueprints (`SET-XXX-<slug>.md`) pushed to GitHub only after implementation matches.
 
 ---
 
-## Features
-
-* **4-Axis Domain Evaluation:** Works for any product (B2B/Governance SaaS, E-commerce, Fintech, 3D Showcases, Portfolios, Docs) by scoring *Density, Tone, Interaction,* and *Goal* instead of a closed category list.
-* **4-Gate Selection Funnel:** Routes Purpose $\rightarrow$ Anti-Repeat Ledger $\rightarrow$ Multi-Angle Pinterest Discovery $\rightarrow$ Engineering/WCAG Validation + 1-Step User Sign-Off.
-* **5 Execution Modes:** `Kickoff`, `Redesign` (audits existing routes/logic first), `Build` (zero live search), `Live Override`, and `Refresh`.
-* **Modular 12-Dimension Remixing:** Combine `palette` from one past set with `surface_effect` or `3d_webgl` from another to invent new systems without starting from zero.
-
----
-
-## Quickstart
-
-Clone the skill into your agent's skills directory (PowerShell on Windows):
-
-```powershell
-git clone https://github.com/KSKeerthivasan/UI-Skill.git "$env:USERPROFILE\.agents\skills\modern-ui-architect"
-```
-
-Then prompt your agent:
-
-```text
-Use modern-ui-architect to kickoff a design system for an AI observability SaaS.
-```
-
-**Expected Result:**
-1. The agent scores your product on the 4 axes, checks `ledger/design-ledger.json`, runs multi-angle Pinterest discovery (`$0` via browser), and presents a **12-Dimension Proposal** (palette hexes, font pairing, aesthetic, 3D/scroll plan) for your 1-step approval.
-2. Once approved, it writes `tokens.css` and `design-system.md` in your project and logs `SET-XXX` in `ledger/design-ledger.json` so subsequent prompts build consistently at ~95% lower token cost.
-
----
-
-## Usage
-
-* **From Your Own Pinterest Board:**
-  ```text
-  Use modern-ui-architect with this Pinterest board <URL> to design a creative developer portfolio.
-  ```
-* **Redesign an Existing Website Safely:**
-  ```text
-  Audit and redesign this existing website using modern-ui-architect without breaking routes or forms.
-  ```
-* **Remix Saved Sets:**
-  ```text
-  Combine palette from SET-001 with a new 3D scroll choreography from Pinterest.
-  ```
-* **Mid-Project Live Section Lookup:**
-  ```text
-  Check live Pinterest trends for this hero section.
-  ```
-* **Refresh Engineering Cheat Sheet:**
-  ```text
-  Refresh UI trends in modern-ui-architect.
-  ```
-
----
-
-## Architecture & Token Efficiency
+## Architecture & 6 Execution Modes
 
 ```mermaid
 flowchart LR
     A["Gate 1: 4 Continuous Axes\n(Density, Tone, Interaction, Goal)"] --> B["Gate 2: Anti-Repeat Ledger\n(Exclude used sets in design-ledger.json)"]
     B --> C["Gate 3: Live Pinterest Discovery\n(Multi-angle + Less AI + Video + Visit site)"]
-    C --> D["Gate 4: Deployability Filter\n(WCAG AA + Free Fonts + 3D/Scroll Perf)"]
+    C --> D["Gate 4: UX + Deployability Filter\n(WAI-ARIA + OKLCH/WCAG AA + Perf)"]
     D --> E["1-Step User Sign-Off\n(Lock tokens.css + design-system.md)"]
+    E --> F["Mode 6: Verify & Publish\n(Diff pins vs code -> Blueprint -> GitHub)"]
 ```
 
-| Workflow Mode | When It Runs | Est. Reference Token Overhead |
+| Mode | When It Runs | What It Does |
 | :--- | :--- | :--- |
-| **Pure Live-First (Avoided)** | Every UI prompt | ~15,000 – 35,000+ tokens/prompt |
-| **Kickoff / Redesign Mode** | 1x per new website or redesign | ~3,000 – 6,000 tokens (1x) |
-| **Build / Migration Mode** | Daily pages, components, edits (95% of prompts) | **~400 – 900 tokens/prompt (~95% savings)** |
-| **Refresh Mode** | Monthly or when `last_updated` > 30 days | ~5,000 – 8,000 tokens (1x) |
+| **1. `Kickoff`** | 1x per new site | Saves WIP pins to `ledger/drafts/`, runs 4-Gate Funnel + Sign-Off, locks `tokens.css` & `design-system.md` |
+| **2. `Redesign`** | 1x per existing site | Audits existing routes/tables/cards/tabs/filters/logic first $\rightarrow$ Kickoff $\rightarrow$ in-place migration |
+| **3. `Build`** | 95% of daily prompts | Reads **only** `tokens.css` + `design-system.md` (~400–900 tokens, **0** live searches) |
+| **4. `Live Override`** | Explicit user request | One-off live Pinterest lookup for a single section; promotes new reusable patterns |
+| **5. `Refresh`** | Monthly / `last_updated` > 30d | Updates `references/trend-radar.md` with current CSS/WebGL/scroll techniques |
+| **6. `Finalize & Publish`** | After build is verified | Runs 4-step Pin-to-Code Verification Gate $\rightarrow$ writes `ledger/blueprints/SET-XXX.md` $\rightarrow$ pushes to GitHub |
 
 ---
 
-## 12-Dimension Production Guardrails
+## Quickstart & Example Prompts
 
-| # | Dimension | Production Output |
-| :---: | :--- | :--- |
-| 1 | `aesthetic` | Layout language & visual hierarchy from live discovery |
-| 2 | `palette` | Semantic tokens (`--bg-canvas`, `--bg-surface`, `--text-primary`, `--accent-primary`) + WCAG AA |
-| 3 | `typography` | Free Google Fonts / Fontshare pairings + fluid `clamp()` scale |
-| 4 | `surface_effect` | Glassmorphism, blur, inner highlights, borders, or matte/brutalist depth |
-| 5 | `3d_webgl` | CSS 3D perspective or lazy-loaded Three.js/R3F/Spline + static mobile fallback |
-| 6 | `scroll_choreo` | Scroll progress, sticky stacking, pinned scrollytelling, frame scrubbing + `prefers-reduced-motion` |
-| 7 | `loader_micro` | Preloaders (<800ms), skeleton states, hover/focus transitions |
-| 8 | `navigation_ia` | Sticky/floating navbar, sidebar, `Cmd+K` palette, mobile drawer, skip link |
-| 9 | `responsive_grid` | Mobile-first breakpoints, container queries, ≥ 44px touch targets |
-| 10 | `interactive_states` | Form validation, empty/loading/error/success states, focus-visible rings |
-| 11 | `a11y_cwv` | Keyboard nav, ARIA live regions, lazy-loaded 3D/video for LCP/INP/CLS |
-| 12 | `seo_deploy` | Semantic HTML5 landmarks, OpenGraph/Twitter meta, favicon/manifest |
+Clone into your agent's skills directory (Windows PowerShell):
+
+```powershell
+git clone https://github.com/KSKeerthivasan/UI-Skill.git "$env:USERPROFILE\.agents\skills\modern-ui-architect"
+```
+
+* **New Website:** *"Use `modern-ui-architect` to kickoff a design system for an AI observability SaaS."*
+* **Redesign Existing App:** *"Audit and redesign this existing website using `modern-ui-architect` without breaking routes, tables, or forms."*
+* **Remix Past Sets:** *"Combine `palette` from `SET-001` with the `left-nav-rail-cmdk` and `right-slide-over-inspector-drawer` from `SET-002`."*
+* **Finalize Blueprint:** *"Website is complete—verify final pins against the code and publish the blueprint to `UI-Skill`."*
 
 ---
 
-## Installation
-
-* **Antigravity / Antigravity IDE (Windows PowerShell):**
-  ```powershell
-  git clone https://github.com/KSKeerthivasan/UI-Skill.git "$env:USERPROFILE\.agents\skills\modern-ui-architect"
-  ```
-* **Cursor / Claude Code / macOS & Linux:**
-  ```bash
-  git clone https://github.com/KSKeerthivasan/UI-Skill.git ~/.agents/skills/modern-ui-architect
-  ```
-
-### Repository Structure
+## Repository Structure
 
 ```text
 UI-Skill/
-├── SKILL.md                    # Core router, 5 modes, 4-Gate Funnel, 12D guardrails
-├── README.md                   # Project documentation
+├── SKILL.md                                    # Core router, 6 modes, 4-Gate Funnel, 12D guardrails
+├── README.md                                   # Project documentation
 ├── ledger/
-│   └── design-ledger.json      # Anti-repeat history + remixable 12D sets
+│   ├── design-ledger.json                      # Anti-repeat index, status/feedback, component highlights
+│   ├── drafts/                                 # Git-ignored WIP pin explorations
+│   └── blueprints/                             # Verified, reproducible website blueprints
+│       ├── BLUEPRINT-TEMPLATE.md               # Standard dynamic blueprint schema
+│       └── SET-002-sentinel-fraud-detection.md # Real-world Sentinel ML terminal blueprint
 ├── references/
-│   ├── trend-radar.md          # Engineering cheat sheet (CSS scroll(), R3F, Bento, Glass)
-│   ├── font-pairings.md        # Free Google Fonts / Fontshare pairings + clamp() scales
-│   └── wcag-tokens.md          # Semantic token rules & WCAG AA contrast guide
+│   ├── ux-standards.md                         # Enterprise UX, WCAG 2.2, Native CSS APIs, Tables/KPIs/Drawers
+│   ├── wcag-tokens.md                          # 3-tier tokens, OKLCH color system, WCAG AA contrast
+│   ├── trend-radar.md                          # Engineering cheat sheet (Scroll, 3D, Bento, Data Viz, D2/Shields)
+│   └── font-pairings.md                        # Free Google Fonts / Fontshare pairings + clamp() scales
 └── templates/
-    ├── tokens.css              # Starter CSS custom properties + Tailwind v4 @theme bridge
-    └── design-system.md        # Starter 12D project design-lock template
+    ├── tokens.css                              # Starter CSS variables + Tailwind v4 @theme bridge
+    └── design-system.md                        # Starter 12D project design-lock template
 ```
 
 ---
 
-## Contributing
+## Contributing & License
 
-Contributions are welcome! Open a PR to add:
-* Production-safe CSS/WebGL/scroll recipes in `references/trend-radar.md`
-* Verified free font pairings in `references/font-pairings.md`
-* Contrast or accessibility improvements in `references/wcag-tokens.md`
-
----
-
-## License
-
-MIT License.
+Pull requests are welcome for `references/ux-standards.md`, `references/trend-radar.md`, `references/font-pairings.md`, and `references/wcag-tokens.md`.  
+**MIT License.**

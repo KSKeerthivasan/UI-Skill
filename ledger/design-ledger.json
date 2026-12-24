@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "policy": {
     "prevent_repeat_by_default": true,
     "allow_explicit_reuse": true,
@@ -8,6 +8,15 @@
   "used_sets": [
     {
       "set_id": "SET-001",
+      "status": "approved",
+      "feedback": "Initial 3D Glassmorphism + Ocean Steward proof-of-concept demo.",
+      "blueprint_path": null,
+      "component_highlights": [
+        "3d-perspective-stage",
+        "ocean-steward-glass",
+        "ring-dots-preloader",
+        "layered-card-stacking"
+      ],
       "project": "modern-ui-demo (Spatial Agent Studio)",
       "created_at": "2026-12-14",
       "domain_axes": {
@@ -35,6 +44,61 @@
         "interactive_states": "Live Form Validation + Focus-visible rings",
         "a11y_cwv": "WCAG AA contrast, semantic landmarks, prefers-reduced-motion",
         "seo_deploy": "HTML5 landmarks, OpenGraph meta, zero-bundle fast LCP"
+      }
+    },
+    {
+      "set_id": "SET-002",
+      "status": "approved",
+      "feedback": "Full redesign of Sentinel Fraud Detection terminal with 18+ Pinterest pins across layout, tables, drawers, and dark-terminal ML charts.",
+      "blueprint_path": "ledger/blueprints/SET-002-sentinel-fraud-detection.md",
+      "component_highlights": [
+        "obsidian-analytics-terminal",
+        "left-nav-rail-cmdk",
+        "right-slide-over-inspector-drawer",
+        "hairline-tabular-data-table",
+        "shap-diverging-bars",
+        "emerald-confusion-matrix-heatmap",
+        "dual-series-model-radar"
+      ],
+      "project": "Sentinel (Fraud Detection ML Terminal)",
+      "created_at": "2026-12-24",
+      "domain_axes": {
+        "density": "dense-data",
+        "tone": "clinical-high-trust",
+        "interaction": "fast-click-and-scan",
+        "goal": "saas-workflow"
+      },
+      "pinterest_sources": [
+        "https://in.pinterest.com/pin/350577152266452519/",
+        "https://in.pinterest.com/pin/1140114461956597535/",
+        "https://in.pinterest.com/pin/1128714725385903249/",
+        "https://in.pinterest.com/pin/444660163238856065/",
+        "https://in.pinterest.com/pin/781656079094608937/",
+        "https://in.pinterest.com/pin/818670038554006609/",
+        "https://in.pinterest.com/pin/219691288069369485/",
+        "https://in.pinterest.com/pin/1147010598890593625/",
+        "https://in.pinterest.com/pin/251005379225753191/",
+        "https://in.pinterest.com/pin/219691288069228633/",
+        "https://in.pinterest.com/pin/424816177368936336/",
+        "https://in.pinterest.com/pin/596797388165022286/",
+        "https://in.pinterest.com/pin/285204588900493137/",
+        "https://in.pinterest.com/pin/285204588900185963/",
+        "https://in.pinterest.com/pin/336995984604467840/",
+        "https://in.pinterest.com/pin/340232946872452462/"
+      ],
+      "dna": {
+        "aesthetic": "Clinical Monochrome Obsidian Analytics Terminal",
+        "palette": "Obsidian #09090B / #111113 / 1px rgba(255,255,255,0.07) / #22C55E / #EF4444",
+        "typography": "Clean UI Sans + Tabular Monospace IDs",
+        "surface_effect": "Flat Matte Quiet Chrome + 1px Hairline Borders",
+        "3d_webgl": "None (high-speed 2D data terminal)",
+        "scroll_choreo": "Sticky headers + slide-over drawer (no scroll-hijacking)",
+        "loader_micro": "Startup chart caching + leading-dot status pills + dark hover tooltips",
+        "navigation_ia": "Grouped Left Rail + Cmd+K Search + Right Slide-Over Inspector Drawer",
+        "responsive_grid": "Left rail + KPI strip + dense queue/chart grid",
+        "interactive_states": "Inline status dropdowns, pill filters, sortable headers, drawer inspection",
+        "a11y_cwv": "WCAG AA dark contrast, tabular-nums, cached chart endpoints",
+        "seo_deploy": "Custom obsidian shield favicon.svg, Docker + GitHub Actions CI"
       }
     }
   ]

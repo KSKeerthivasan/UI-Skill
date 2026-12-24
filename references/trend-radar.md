@@ -65,3 +65,19 @@ staleness_threshold_days: 30
 
 * Keep preloaders under **800ms** or tie dismissal to `window.load` / first meaningful paint—never block interactive content indefinitely.
 * Always include `@media (prefers-reduced-motion: reduce)` to disable spin/pulse/3D transforms and turn sticky stacking into clean static cards.
+
+---
+
+## 6. Dark-Terminal Data Visualization Patterns
+
+* **Area & ROC/PR Curves:** Crisp `#FAFAFA` or emerald `#22C55E` stroke + translucent vertical gradient fade into card surface, faint horizontal gridlines (`rgba(255,255,255,0.06)`), and dark floating hover tooltips.
+* **Diverging Attribution / SHAP Bars:** Semantic coral (`#EF4444` positive risk) vs. emerald (`#22C55E` negative/safe) thin rounded bars over faint `rgba(255,255,255,0.05)` tracks with right-aligned `tabular-nums` values.
+* **Matrices & Heatmaps:** Rounded cells with dark gaps, stepped tonal ramps, and centered `tabular-nums` counts + percentages.
+
+---
+
+## 7. Architecture Diagrams & Repo Presentation Tooling (`$0`)
+
+* **Diagrams as Code:** `terrastruct/d2` (`.d2` sources $\rightarrow$ custom-themed dark SVGs) or Mermaid for README flowcharts.
+* **Monochrome Badges & Stack Icons:** `shields.io` (`flat-square` with `labelColor` + `color` matched to `--bg-canvas`) and `skillicons.dev` (`&theme=dark`).
+* **Local Screenshot Framing:** Python Pillow script wrapping `1440x900` browser screenshots in rounded window frames with hairline borders and drop shadows (replaces paid mockup tools).
