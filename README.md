@@ -2,10 +2,10 @@
 
 > A `$0`-cost, discovery-first UI and Enterprise UX skill for AI coding agents that pulls live Pinterest inspiration once per project, locks a non-repeating 12-dimension design system, and verifies shipped code before publishing blueprints to GitHub.
 
-[![Cost](https://img.shields.io/badge/Cost-%240%20No%20Paid%20APIs-1C1C1F?style=flat-square&labelColor=09090B)](SKILL.md)
-[![Token Savings](https://img.shields.io/badge/Build%20Tokens-~95%25%20Saved-1C1C1F?style=flat-square&labelColor=09090B)](#token-budget)
-[![Standards](https://img.shields.io/badge/UX-WCAG%202.2%20%2F%20OKLCH-1C1C1F?style=flat-square&labelColor=09090B)](references/ux-standards.md)
-[![License](https://img.shields.io/badge/License-MIT-1C1C1F?style=flat-square&labelColor=09090B)](LICENSE)
+[![Cost](https://img.shields.io/badge/Cost-%240%20No%20Paid%20APIs-0D9488?style=flat-square&labelColor=1E293B)](SKILL.md)
+[![Token Savings](https://img.shields.io/badge/Build%20Tokens-~95%25%20Saved-16A34A?style=flat-square&labelColor=1E293B)](#token-budget)
+[![Standards](https://img.shields.io/badge/UX-WCAG%202.2%20%2F%20OKLCH-4F46E5?style=flat-square&labelColor=1E293B)](references/ux-standards.md)
+[![License](https://img.shields.io/badge/License-MIT-0284C7?style=flat-square&labelColor=1E293B)](LICENSE)
 
 [Why](#why-modern-ui-architect) · [Architecture](#architecture) · [Scenarios](#scenarios--walkthroughs) · [Modes](#6-execution-modes) · [12D Guardrails](#12-dimension-guardrails) · [Blueprints](#reproducible-blueprints) · [Quickstart](#quickstart) · [Limitations](#honest-limitations) · [Contributing](#contributing)
 

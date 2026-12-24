@@ -1,80 +1,125 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" role="img" aria-label="Modern UI Architect 4-Gate Funnel and Verification Pipeline">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 420" width="1040" height="420" role="img" aria-label="Modern UI Architect System Architecture">
   <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#18181B" stroke-width="1" />
+    </pattern>
     <style>
       .bg { fill: #09090B; }
-      .card { fill: #111113; stroke: #27272A; stroke-width: 1; rx: 12; }
-      .card-accent { fill: #111113; stroke: #22C55E; stroke-width: 1.2; rx: 12; }
+      .zone { fill: #0F1115; stroke: #27272A; stroke-width: 1.2; rx: 14; }
+      .zone-verify { fill: #0B1510; stroke: #166534; stroke-width: 1.2; rx: 14; }
+      .node { fill: #14171D; stroke: #2E3440; stroke-width: 1; rx: 10; }
+      .node-teal { fill: #0E1C21; stroke: #0D9488; stroke-width: 1.2; rx: 10; }
+      .node-green { fill: #0D1F15; stroke: #22C55E; stroke-width: 1.2; rx: 10; }
+      .node-indigo { fill: #131629; stroke: #6366F1; stroke-width: 1.2; rx: 10; }
+      .h-zone { fill: #A1A1AA; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; }
+      .h-green { fill: #4ADE80; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; }
       .title { fill: #FAFAFA; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; font-size: 13px; font-weight: 600; }
-      .sub { fill: #A1A1AA; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; font-size: 11px; }
-      .tag { fill: #7EB1B9; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; font-weight: 600; }
-      .tag-green { fill: #22C55E; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; font-weight: 600; }
-      .arrow { stroke: #52525B; stroke-width: 1.5; fill: none; marker-end: url(#head); }
-      .arrow-green { stroke: #22C55E; stroke-width: 1.5; fill: none; marker-end: url(#head-green); }
+      .sub { fill: #9CA3AF; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; font-size: 11px; }
+      .pill { fill: #1E293B; rx: 6; }
+      .pill-t { fill: #38BDF8; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; font-weight: 600; }
+      .line { stroke: #475569; stroke-width: 1.6; fill: none; marker-end: url(#arr); }
+      .line-teal { stroke: #14B8A6; stroke-width: 1.8; fill: none; marker-end: url(#arr-t); }
+      .line-green { stroke: #22C55E; stroke-width: 1.8; fill: none; marker-end: url(#arr-g); }
+      .line-dash { stroke: #52525B; stroke-width: 1.4; stroke-dasharray: 4 4; fill: none; marker-end: url(#arr); }
     </style>
-    <marker id="head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#52525B" />
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569" />
     </marker>
-    <marker id="head-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <marker id="arr-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#14B8A6" />
+    </marker>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
       <path d="M 0 1 L 10 5 L 0 9 z" fill="#22C55E" />
     </marker>
   </defs>
 
-  <rect class="bg" width="960" height="320" rx="16" />
+  <!-- Canvas + Subtle Technical Grid -->
+  <rect class="bg" width="1040" height="420" rx="16" />
+  <rect width="1040" height="420" rx="16" fill="url(#grid)" opacity="0.6" />
 
-  <!-- Top Row: 4-Gate Selection Funnel -->
-  <rect class="card" x="28" y="32" width="196" height="96" />
-  <text class="tag" x="44" y="56">GATE 1 · PURPOSE</text>
-  <text class="title" x="44" y="78">4 Continuous Axes</text>
-  <text class="sub" x="44" y="96">Density · Tone · Interaction</text>
-  <text class="sub" x="44" y="112">Goal (Any domain)</text>
+  <!-- ZONE 1: INPUTS & DISCOVERY -->
+  <rect class="zone" x="24" y="24" width="250" height="372" />
+  <text class="h-zone" x="42" y="48">1. INPUTS &amp; DISCOVERY ($0)</text>
 
-  <path class="arrow" d="M 224 80 L 256 80" />
+  <rect class="node" x="40" y="64" width="218" height="72" />
+  <text class="title" x="54" y="88">Request &amp; Codebase Audit</text>
+  <text class="sub" x="54" y="106">New Site OR Existing Redesign</text>
+  <text class="sub" x="54" y="122">Routes, Tables, KPIs, Drawers</text>
 
-  <rect class="card" x="260" y="32" width="196" height="96" />
-  <text class="tag" x="276" y="56">GATE 2 · ANTI-REPEAT</text>
-  <text class="title" x="276" y="78">Design Ledger Check</text>
-  <text class="sub" x="276" y="96">Excludes used sets</text>
-  <text class="sub" x="276" y="112">Supports cross-set remix</text>
+  <rect class="node-teal" x="40" y="152" width="218" height="84" />
+  <text class="title" x="54" y="176">Live Pinterest Browser</text>
+  <text class="sub" x="54" y="194">Multi-angle + Less AI + Video</text>
+  <text class="sub" x="54" y="210">Search image + Visit site CSS</text>
+  <text class="sub" x="54" y="226">Saved 1x to ledger/drafts/</text>
 
-  <path class="arrow" d="M 456 80 L 488 80" />
+  <rect class="node" x="40" y="252" width="218" height="68" />
+  <text class="title" x="54" y="276">design-ledger.json</text>
+  <text class="sub" x="54" y="294">Blocks repeated sets (SET-001..)</text>
+  <text class="sub" x="54" y="310">Enables cross-set remixing</text>
 
-  <rect class="card" x="492" y="32" width="204" height="96" />
-  <text class="tag" x="508" y="56">GATE 3 · DISCOVERY ($0)</text>
-  <text class="title" x="508" y="78">Live Pinterest Search</text>
-  <text class="sub" x="508" y="96">Multi-angle + Less AI + Video</text>
-  <text class="sub" x="508" y="112">Search image + Visit site</text>
+  <rect class="pill" x="40" y="336" width="218" height="42" />
+  <text class="pill-t" x="56" y="361">Runs 1x at Kickoff / Redesign</text>
 
-  <path class="arrow" d="M 696 80 L 728 80" />
+  <!-- ZONE 2: 4-GATE ARCHITECTURE ENGINE -->
+  <rect class="zone" x="304" y="24" width="380" height="372" />
+  <text class="h-zone" x="322" y="48">2. 4-GATE SELECTION &amp; UX ENGINE</text>
 
-  <rect class="card" x="732" y="32" width="200" height="96" />
-  <text class="tag" x="748" y="56">GATE 4 · VALIDATION</text>
-  <text class="title" x="748" y="78">UX + OKLCH + Sign-Off</text>
-  <text class="sub" x="748" y="96">WAI-ARIA · WCAG 2.2 · Perf</text>
-  <text class="sub" x="748" y="112">1-Step User Approval</text>
+  <rect class="node" x="322" y="64" width="166" height="66" />
+  <text class="title" x="334" y="86">Gate 1: 4 Axes</text>
+  <text class="sub" x="334" y="104">Density · Tone</text>
+  <text class="sub" x="334" y="119">Interaction · Goal</text>
 
-  <!-- Connector down -->
-  <path class="arrow" d="M 832 128 L 832 172" />
+  <rect class="node" x="500" y="64" width="166" height="66" />
+  <text class="title" x="512" y="86">Gate 2: Anti-Repeat</text>
+  <text class="sub" x="512" y="104">Exclude past sets</text>
+  <text class="sub" x="512" y="119">Prioritize favorites</text>
 
-  <!-- Bottom Row: Lock -> Build -> Verify -> Publish -->
-  <rect class="card" x="628" y="176" width="304" height="108" />
-  <text class="tag" x="644" y="200">LOCKED PROJECT SYSTEM</text>
-  <text class="title" x="644" y="222">tokens.css + design-system.md</text>
-  <text class="sub" x="644" y="242">Build Mode: ~400-900 tokens/prompt</text>
-  <text class="sub" x="644" y="258">95% savings · Zero live search drift</text>
+  <path class="line" d="M 488 97 L 500 97" />
 
-  <path class="arrow" d="M 628 230 L 584 230" />
+  <rect class="node-teal" x="322" y="148" width="344" height="62" />
+  <text class="title" x="336" y="170">Gate 3: 12-Dimension Visual Synthesis</text>
+  <text class="sub" x="336" y="188">Aesthetic · Palette · Typography · Surface · 3D · Scroll · Loader</text>
 
-  <rect class="card" x="328" y="176" width="252" height="108" />
-  <text class="tag" x="344" y="200">MODE 6 · VERIFICATION GATE</text>
-  <text class="title" x="344" y="222">Diff Pins vs. Shipped Code</text>
-  <text class="sub" x="344" y="242">Drops unused draft pins</text>
-  <text class="sub" x="344" y="258">Requires user confirmation</text>
+  <path class="line-teal" d="M 494 130 L 494 148" />
 
-  <path class="arrow-green" d="M 328 230 L 284 230" />
+  <rect class="node-indigo" x="322" y="228" width="344" height="150" />
+  <text class="title" x="336" y="250">Gate 4: Enterprise UX &amp; Token Validation</text>
+  <text class="sub" x="336" y="272">• ux-standards.md — Dialog/Popover, Esc, Arrow keys, Tabular</text>
+  <text class="sub" x="336" y="290">• wcag-tokens.md — 3-tier tokens, OKLCH, WCAG 2.2 AA</text>
+  <text class="sub" x="336" y="308">• trend-radar.md — CSS scroll(), R3F fallbacks, Recharts</text>
+  <text class="sub" x="336" y="326">• font-pairings.md — Free Google Fonts / Fontshare + clamp()</text>
+  <text class="pill-t" x="336" y="358">→ 1-Step User Sign-Off Before Generating Code</text>
 
-  <rect class="card-accent" x="28" y="176" width="252" height="108" />
-  <text class="tag-green" x="44" y="200">GITHUB · REPRODUCIBLE</text>
-  <text class="title" x="44" y="222">ledger/blueprints/SET-XXX.md</text>
-  <text class="sub" x="44" y="242">Updates design-ledger.json</text>
-  <text class="sub" x="44" y="258">Promotes reusable UX rules</text>
+  <path class="line-teal" d="M 494 210 L 494 228" />
+
+  <!-- ZONE 3: DAILY BUILD & VERIFIED PUBLISH -->
+  <rect class="zone-verify" x="714" y="24" width="302" height="372" />
+  <text class="h-green" x="732" y="48">3. LOCKED BUILD &amp; GITHUB SYNC</text>
+
+  <rect class="node" x="732" y="64" width="266" height="92" />
+  <text class="title" x="746" y="88">Build Mode (95% of Prompts)</text>
+  <text class="sub" x="746" y="106">Reads ONLY tokens.css +</text>
+  <text class="sub" x="746" y="122">design-system.md (~400–900 tokens)</text>
+  <text class="pill-t" x="746" y="142">~95% Token Savings · Zero Drift</text>
+
+  <rect class="node" x="732" y="172" width="266" height="84" />
+  <text class="title" x="746" y="196">Mode 6: Verification Gate</text>
+  <text class="sub" x="746" y="214">1. Inspect shipped code &amp; live UI</text>
+  <text class="sub" x="746" y="230">2. Diff pins vs. code (drop unused)</text>
+  <text class="sub" x="746" y="246">3. Wait for user confirmation</text>
+
+  <rect class="node-green" x="732" y="272" width="266" height="106" />
+  <text class="title" x="746" y="296">Finalized GitHub Repo</text>
+  <text class="sub" x="746" y="314">• ledger/blueprints/SET-XXX.md</text>
+  <text class="sub" x="746" y="330">• design-ledger.json updated</text>
+  <text class="sub" x="746" y="346">• Reusable UX rules promoted</text>
+  <text class="sub" x="746" y="362">• Synced to Antigravity &amp; IDE</text>
+
+  <!-- Cross-Zone Arrows -->
+  <path class="line" d="M 258 100 L 322 100" />
+  <path class="line-teal" d="M 258 190 L 322 178" />
+  <path class="line" d="M 258 286 L 304 108" />
+  <path class="line-teal" d="M 666 286 L 700 286 L 700 110 L 732 110" />
+  <path class="line-dash" d="M 865 156 L 865 172" />
+  <path class="line-green" d="M 865 256 L 865 272" />
 </svg>
